@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -8,12 +9,19 @@ function App() {
   const reset = () => setCount(0)
 
   return (
-    <div style={{ textAlign: 'center', marginTop: '50px' }}>
-      <h1>Counter: {count}</h1>
-      <div style={{ display: 'flex', gap: '10px', justifyContent: 'center' }}>
-        <button onClick={decrement}>Decrement</button>
-        <button onClick={reset}>Reset</button>
-        <button onClick={increment}>Increment</button>
+    <div className="counter-app">
+      <h1>Counter</h1>
+      <div className="counter-display">{count}</div>
+      <div className="counter-controls">
+        <button className="counter-button decrement" onClick={decrement}>
+          Decrement
+        </button>
+        <button className="counter-button reset" onClick={reset}>
+          Reset
+        </button>
+        <button className="counter-button increment" onClick={increment}>
+          Increment
+        </button>
       </div>
     </div>
   )
