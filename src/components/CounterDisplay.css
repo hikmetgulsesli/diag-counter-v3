@@ -1,0 +1,21 @@
+.counter-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+}
+
+.counter-value {
+  font-size: 4rem; /* 64px - larger than 48px requirement */
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  text-align: center;
+  line-height: 1;
+  min-width: 120px;
+}
+
+@media (min-width: 768px) {
+  .counter-value {
+    font-size: 5rem; /* 80px on larger screens */
+  }
+}
