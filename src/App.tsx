@@ -8,12 +8,14 @@ function App() {
   const reset = () => setCount(0)
 
   return (
-    <div style={{ textAlign: 'center', marginTop: '50px' }}>
-      <h1>Counter: {count}</h1>
-      <div style={{ display: 'flex', gap: '10px', justifyContent: 'center' }}>
-        <button onClick={decrement}>Decrement</button>
-        <button onClick={reset}>Reset</button>
-        <button onClick={increment}>Increment</button>
+    <div className="container">
+      <div className="card">
+        <h1>Counter: {count}</h1>
+        <div style={{ display: 'flex', gap: 'var(--space-2)', justifyContent: 'center' }}>
+          <button onClick={decrement}>Decrement</button>
+          <button onClick={reset}>Reset</button>
+          <button onClick={increment}>Increment</button>
+        </div>
       </div>
     </div>
   )

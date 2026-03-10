@@ -1,0 +1,17 @@
+=== US-003: Counter state hook and business logic ===
+COMPLETED: 2026-03-10T15:39:14+03:00
+FILES CHANGED:
+- src/hooks/useCounter.ts (new)
+- src/hooks/useCounter.test.ts (new)
+- vitest.config.ts (new)
+- src/test/setup.ts (new)
+- package.json (test script added)
+- src/App.tsx (updated to use hook)
+
+KEY DECISIONS:
+- Created useCounter hook with useCallback for memoization
+- Used TypeScript interface for type safety
+- Added vitest with @testing-library/react for testing
+
+DEPENDENCIES ADDED: vitest, @testing-library/react, @testing-library/jest-dom, jsdom
+
