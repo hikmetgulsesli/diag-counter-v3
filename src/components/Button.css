@@ -1,0 +1,89 @@
+/* Base button styles with 44px minimum touch target */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.btn-label {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Focus state for accessibility */
+.btn:focus-visible {
+  outline: 3px solid var(--color-focus, #646cff);
+  outline-offset: 2px;
+}
+
+/* Disabled state */
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Increment button - primary/green */
+.btn-increment {
+  background-color: #22c55e;
+  color: white;
+  border-color: #22c55e;
+}
+
+.btn-increment:hover:not(:disabled) {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.btn-increment:active:not(:disabled) {
+  background-color: #15803d;
+  border-color: #15803d;
+  transform: scale(0.98);
+}
+
+/* Decrement button - secondary/red */
+.btn-decrement {
+  background-color: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+.btn-decrement:hover:not(:disabled) {
+  background-color: #dc2626;
+  border-color: #dc2626;
+}
+
+.btn-decrement:active:not(:disabled) {
+  background-color: #b91c1c;
+  border-color: #b91c1c;
+  transform: scale(0.98);
+}
+
+/* Reset button - neutral/gray */
+.btn-reset {
+  background-color: #6b7280;
+  color: white;
+  border-color: #6b7280;
+}
+
+.btn-reset:hover:not(:disabled) {
+  background-color: #4b5563;
+  border-color: #4b5563;
+}
+
+.btn-reset:active:not(:disabled) {
+  background-color: #374151;
+  border-color: #374151;
+  transform: scale(0.98);
+}
