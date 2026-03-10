@@ -1,0 +1,41 @@
+=== US-002: Design tokens and global styles setup ===
+COMPLETED: 2026-03-10T15:41:20+03:00
+FILES CHANGED: 
+- src/design-tokens.css (new) - Design tokens as CSS variables
+- src/index.css (updated) - Global styles with design tokens import
+- index.html (updated) - Google Fonts (Sora, Nunito Sans)
+KEY DECISIONS: Used DevTool/CLI minimal palette, CSS custom properties for all design values
+DEPENDENCIES ADDED: None (using Google Fonts CDN)
+
+=== US-004: CounterDisplay component ===
+COMPLETED: 2026-03-10T16:50:00+03:00
+FILES CHANGED:
+- src/design-tokens.css (new)
+- src/index.css (updated with design token imports)
+- src/components/CounterDisplay.tsx (new)
+- src/components/CounterDisplay.css (new)
+- src/App.tsx (updated to use CounterDisplay)
+- src/App.css (added button-group styling)
+
+KEY DECISIONS:
+- Used CSS custom properties for all design tokens
+- CounterDisplay uses 4rem (64px) font size, meeting the 48px+ requirement
+- Responsive design: 5rem (80px) on larger screens
+- Component accepts count as prop and renders it centered
+
+DEPENDENCIES ADDED: None
+
+=== US-006: ButtonGroup layout component ===
+COMPLETED: 2026-03-10T18:01:00+03:00
+FILES CHANGED:
+- src/components/ButtonGroup.tsx (new)
+- src/components/ButtonGroup.css (new)
+- src/App.tsx (updated to use ButtonGroup)
+
+KEY DECISIONS:
+- Created ButtonGroup component with props for increment, decrement, and reset handlers
+- Responsive flexbox layout: 16px gap on mobile, 24px gap on desktop
+- Buttons are evenly spaced and centered
+- Used aria-labels for accessibility
+
+DEPENDENCIES ADDED: None
