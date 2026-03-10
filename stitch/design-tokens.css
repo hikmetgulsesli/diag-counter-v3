@@ -1,0 +1,15 @@
+/* design-tokens.css — auto-generated from Stitch HTML */
+:root {
+  --color-primary: #22d3ee;
+  --color-secondary: #a3e635;
+  --color-background-light: #f6f8f8;
+  --color-background-dark: #18181b;
+  --color-surface: #27272a;
+  --font-display: Sora, sans-serif;
+  --font-body: Nunito Sans, sans-serif;
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+  --font-google-0: Nunito Sans;
+}
